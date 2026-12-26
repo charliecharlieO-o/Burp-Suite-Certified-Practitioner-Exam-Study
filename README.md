@@ -2809,7 +2809,7 @@ Origin: http://subdomain.TARGET.NET
 
 If you observe the vulnerable CORS allowing an an HTTP subdomain it may be vulnerable to MITM attacks, if the subdomain sends `X-Frame-Options: SAMEORIGIN`
 
-![Screenshot From 2026-12-23 20-06-07.png](images/Screenshot From 2026-12-23 20-06-07.png)
+![cors-http-upgrade.png](images/cors-http-upgrade.png)
 
 That means we can't frame it in a page with `<iframe>` it must be loaded as a top level page which Chrome's HTTPS upgrade blocks.
 
